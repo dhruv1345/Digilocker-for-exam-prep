@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=digilocker_examprep
+POSTGRES_USER=QrrDAhgxZLUVfiFHfYZparbZsgsKoWDk
+POSTGRES_PASSWORD=DD8uYcvggg4XPN2SPITiT33yOd8YqINtLmmsPcLg0abbp4nPloURlIlm5odJodbC
